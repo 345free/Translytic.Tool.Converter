@@ -1,0 +1,10 @@
+bin
+.vs
+obj
+.idea
+**/launchSettings.json
+packages
+_bmad
+_bmad-output
+.claude
+.run

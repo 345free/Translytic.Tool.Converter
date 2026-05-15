@@ -1,0 +1,6 @@
+Chinese,Code Translation,Description
+文档格式,Img | Txt | Pdf | Word,支持的图像、文本、PDF和Word文档类型
+识别引擎,Abbyy | Acrobat,ABBYY和Adobe Acrobat文档识别与处理引擎
+自动执行,Automator | Runner,自动化文档处理任务的核心执行器与运行器
+处理流程,Step | Program | Assembly,处理步骤定义、程序脚本及文档组装流程
+文档分析,Reader | Section | Lang,文档读取器、区域划分及语言识别设置

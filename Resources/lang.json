@@ -1,0 +1,236 @@
+﻿{
+  "zh": [
+    "Chinese Simplified",
+    "Chinese Simplified and English"
+  ],
+  "en": [
+    "English",
+    "English phonetic transcriptions",
+    "Old English"
+  ],
+  "ja": [
+    "Japanese",
+    "Japanese and English"
+  ],
+  "ru": [
+    "Russian",
+    "Russian and English",
+    "Russian (Old Spelling)",
+    "Russian with stress marks"
+  ],
+  "fr": [
+    "French",
+    "Old French"
+  ],
+  "de": [
+    "German",
+    "German (Luxembourg)",
+    "German (New Spelling)",
+    "Old German"
+  ],
+  "es": [
+    "Spanish",
+    "Old Spanish"
+  ],
+  "pt": [
+    "Portuguese",
+    "Portuguese (Brazilian)"
+  ],
+  "ko": [
+    "Korean",
+    "Korean and English",
+    "Korean (Hangul)"
+  ],
+  "th": [
+    "Thai"
+  ],
+  "vi": [
+    "Vietnamese"
+  ],
+  "ms": [
+    "Malay (Malaysian)"
+  ],
+  "ar": [
+    "Arabic (Saudi Arabia)",
+    "Arabic and English"
+  ],
+  "id": [
+    "Indonesian"
+  ],
+  "cs": [
+    "Czech"
+  ],
+  "it": [
+    "Italian",
+    "Old Italian"
+  ],
+  "nl": [
+    "Dutch",
+    "Dutch (Belgian)"
+  ],
+  "bg": [
+    "Bulgarian"
+  ],
+  "el": [
+    "Greek"
+  ],
+  "hr": [
+    "Croatian"
+  ],
+  "hu": [
+    "Hungarian"
+  ],
+  "he": [
+    "Hebrew"
+  ],
+  "et": [
+    "Estonian"
+  ],
+  "sl": [
+    "Slovenian"
+  ],
+  "tr": [
+    "Turkish"
+  ],
+  "pl": [
+    "Polish"
+  ],
+  "ro": [
+    "Romanian",
+    "Romanian (Moldova)"
+  ],
+  "sk": [
+    "Slovak"
+  ],
+  "uk": [
+    "Ukrainian"
+  ],
+  "sq": [
+    "Albanian"
+  ],
+  "mk": [
+    "Macedonian"
+  ],
+  "ug": [
+    "Uighur (Latin)",
+    "Uighur (Cyrillic)"
+  ],
+  "da": [
+    "Danish"
+  ],
+  "fi": [
+    "Finnish"
+  ],
+  "la": [
+    "Latin"
+  ],
+  "zh-Hant": [
+    "Chinese Traditional",
+    "Chinese Traditional and English"
+  ],
+  "sv": [
+    "Swedish"
+  ],
+  "ga": [
+    "Irish"
+  ],
+  "az": [
+    "Azeri (Latin)",
+    "Azeri (Cyrillic)"
+  ],
+  "be": [
+    "Belarusian"
+  ],
+  "pot": [
+    "Portuguese",
+    "Portuguese (Brazilian)"
+  ],
+  "is": [
+    "Icelandic"
+  ],
+  "ha": [
+    "Hausa"
+  ],
+  "kk": [
+    "Kazakh"
+  ],
+  "ky": [
+    "Kirghiz"
+  ],
+  "lv": [
+    "Latvian",
+    "Latvian Gothic"
+  ],
+  "lt": [
+    "Lithuanian"
+  ],
+  "mi": [
+    "Maori"
+  ],
+  "mn": [
+    "Mongol"
+  ],
+  "af": [
+    "Afrikaans"
+  ],
+  "no": [
+    "Norwegian",
+    "Norwegian (Bokmal)",
+    "Norwegian (Nynorsk)"
+  ],
+  "sr": [
+    "Serbian (Latin)",
+    "Serbian (Cyrillic)"
+  ],
+  "sw": [
+    "Swahili"
+  ],
+  "zh-Hant-tw": [
+    "Chinese Traditional",
+    "Chinese Traditional and English"
+  ],
+  "tg": [
+    "Tajik"
+  ],
+  "cy": [
+    "Welsh"
+  ],
+  "uz": [
+    "Uzbek (Latin)",
+    "Uzbek (Cyrillic)"
+  ],
+  "zh-Hant-hk": [
+    "Chinese Traditional",
+    "Chinese Traditional and English"
+  ],
+  "hy": [
+    "Armenian (Grabar)",
+    "Armenian (Eastern)",
+    "Armenian (Western)"
+  ],
+  "kor": [
+    "Korean",
+    "Korean and English",
+    "Korean (Hangul)"
+  ],
+  "xh": [
+    "Xhosa"
+  ],
+  "zu": [
+    "Zulu"
+  ],
+  "mt": [
+    "Maltese"
+  ],
+  "lb": [
+    "German (Luxembourg)"
+  ],
+  "en-GB": [
+    "English",
+    "English phonetic transcriptions",
+    "Old English"
+  ],
+  "sr-Latn": [
+    "Serbian (Latin)"
+  ]
+}
